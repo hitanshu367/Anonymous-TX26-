@@ -14,3 +14,28 @@ The tools i have used are
 
 This is my own project and i am making it under the program called "PHANTOM" By HACKCLUB it
 is an platform where teen makes cool stuff just like meeee:)
+
+Specs of this transmitter are 
+1. 11 analog 
+  1.1 4 joystick analog 
+  1.2 5 potentialmeter 
+  1.3 2 schoral wheel 
+
+2. 15 digital 
+  2.1 10 Toggle switch 
+  2.2 5 tactical switch 
+      1 of joystick and 4 of external 
+
+3. Radio: Lora (ex.E22)
+
+4. MCU: ESP32 (version not decided yet)
+
+5. Barometer: BPM280 5V
+
+6. Nine-axis Gyro: GY-9250
+
+7. Touch switch: TTP223R
+
+8. Serial Mosfet: 74HC165
+
+This is not end of the list 
